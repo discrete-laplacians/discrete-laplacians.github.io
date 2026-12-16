@@ -1,0 +1,8 @@
+.venv/
+.DS_Store
+__pycache__/
+.claude/
+# private / not part of the site
+DELTA.pdf
+2025-12-10_discrete-lapacians-2026-logo/
+logo-2027/candidates/
