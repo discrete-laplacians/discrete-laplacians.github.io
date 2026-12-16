@@ -128,7 +128,7 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
 .hero-note { margin: 0.8rem 0 0; color: var(--muted); text-shadow: 0 0 12px #ebe7e5, 0 0 4px #ebe7e5; }
 
 .eyebrow {
-  display: inline-block; margin: 0 0 1.6rem; padding: 0.35rem 1rem; border-radius: 999px;
+  display: block; width: fit-content; margin: 0 auto 1.6rem; padding: 0.35rem 1rem; border-radius: 999px;
   background: var(--deep); color: #fff; font-weight: 700; font-size: 0.95rem;
   letter-spacing: 0.08em; text-transform: uppercase;
 }
