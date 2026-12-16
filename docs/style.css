@@ -134,3 +134,10 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
   background: var(--deep); color: #fff; font-weight: 700; font-size: 0.95rem;
   letter-spacing: 0.08em; text-transform: uppercase;
 }
+
+.people { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.9rem; }
+.people li { display: grid; grid-template-columns: 11rem 1fr; gap: 1rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--line); }
+.people li:last-child { border-bottom: 0; }
+.people .name { font-weight: 700; }
+.people .aff { color: var(--muted); }
+@media (max-width: 560px) { .people li { grid-template-columns: 1fr; gap: 0; } }
