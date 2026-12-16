@@ -28,7 +28,9 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
 /* ---------- hero ---------- */
 .hero {
   position: relative;
-  background: #ebe7e5 url("assets/network.svg") center / cover no-repeat;
+  background:
+    radial-gradient(ellipse 60% 75% at 50% 58%, rgba(235, 231, 229, 0.96) 0%, rgba(235, 231, 229, 0.9) 45%, rgba(235, 231, 229, 0) 100%),
+    #ebe7e5 url("assets/network.svg") center / cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
 .nav {
@@ -56,7 +58,7 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
   margin: 1.6rem auto 0.4rem; max-width: 24ch; color: var(--ink);
 }
 .hero h1, .hero-sub, .hero-meta { text-shadow: 0 0 12px #ebe7e5, 0 0 4px #ebe7e5; }
-.hero-sub { font-size: 1.15rem; margin: 0; color: var(--muted); }
+.hero-sub { font-size: 1.15rem; margin: 0; color: #3d3542; }
 .hero-meta { display: flex; justify-content: center; flex-wrap: wrap; gap: 0.4rem 1.6rem; margin: 1rem 0 0; font-weight: 600; }
 .hero-cta { margin: 2rem 0 0; }
 
@@ -125,7 +127,7 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
 }
 
 .narrow { max-width: 44rem; }
-.hero-note { margin: 0.8rem 0 0; color: var(--muted); text-shadow: 0 0 12px #ebe7e5, 0 0 4px #ebe7e5; }
+.hero-note { margin: 0.8rem 0 0; color: #3d3542; text-shadow: 0 0 12px #ebe7e5, 0 0 4px #ebe7e5; }
 
 .eyebrow {
   display: block; width: fit-content; margin: 0 auto 1.6rem; padding: 0.35rem 1rem; border-radius: 999px;
