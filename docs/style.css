@@ -72,7 +72,7 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
 
 /* ---------- sections ---------- */
 .section { padding: 4.5rem 0; }
-.section.alt { background: var(--alt); }
+.section.alt, main .section:nth-of-type(even) { background: var(--alt); }
 .wrap { max-width: var(--max); margin: 0 auto; padding: 0 1.25rem; }
 .two-col { display: grid; grid-template-columns: 3fr 2fr; gap: 3.5rem; }
 .lead { font-size: 1.15rem; }
@@ -141,3 +141,10 @@ h3 { font-size: 1.05rem; margin: 1.8rem 0 0.6rem; text-transform: uppercase; let
 .people .name { font-weight: 700; }
 .people .aff { color: var(--muted); }
 @media (max-width: 560px) { .people li { grid-template-columns: 1fr; gap: 0; } }
+
+/* Markdown content */
+main .section:first-of-type h2 + p { font-size: 1.15rem; }
+#organisers + ul { list-style: none; padding: 0; margin: 0; }
+#organisers + ul li { padding: 0.6rem 0; border-bottom: 1px solid var(--line); color: var(--muted); }
+#organisers + ul li:last-child { border-bottom: 0; }
+#organisers + ul strong { color: var(--ink); }

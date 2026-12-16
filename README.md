@@ -4,17 +4,22 @@ Website for **Discrete Laplacians: Theory and Applications (DELTA/Δ)**, a satel
 
 Live at **https://discrete-laplacians.github.io/**
 
-## Structure
+## Editing
+
+All the text is in [`docs/index.md`](docs/index.md): the banner fields at the top, then the page in Markdown. Each `## Heading` becomes its own section. Edit it on GitHub (pencil icon → *Commit changes*) and the site updates within a minute or two.
 
 ```
-docs/        the website (HTML + CSS), served by GitHub Pages from main/docs
-logo-2027/   scripts that generate the logo and background
+docs/index.md            page content
+docs/_layouts/default.html   page layout (banner, logo, footer)
+docs/style.css           styles
+logo-2027/               scripts that generate the logo and background
 ```
 
-## Local preview
+To preview locally (needs Ruby):
 
 ```bash
-python3 -m http.server 8027 --directory docs
+bundle install
+bundle exec jekyll serve --source docs
 ```
 
 ## Logo

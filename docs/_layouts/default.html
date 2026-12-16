@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <meta property="og:title" content="{{ page.heading }}">
+  <meta property="og:description" content="{{ page.subtitle }} · {{ page.location }}, {{ page.when }}">
+  <meta property="og:image" content="{{ '/assets/logo.png' | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    {% if page.badge %}<p class="eyebrow">{{ page.badge }}</p>{% endif %}
+    <img class="logo" src="{{ '/assets/logo.svg' | relative_url }}" alt="DL27 logo: the letters DL27 cut into triangles and coloured by a graph Laplacian eigenvector" width="728" height="262">
+    <h1>{{ page.heading }}</h1>
+    {% if page.subtitle %}<p class="hero-sub">{{ page.subtitle }}</p>{% endif %}
+    <p class="hero-meta"><span>{{ page.location }}</span><span>{{ page.when }}</span></p>
+    {% if page.note %}<p class="hero-note">{{ page.note }}</p>{% endif %}
+  </div>
+</header>
+
+<main>
+{%- comment -%} Each "## Heading" in the Markdown becomes its own section with alternating background. {%- endcomment -%}
+{%- assign parts = content | split: '<h2' -%}
+{%- for part in parts -%}
+  {%- if forloop.first -%}
+    {%- assign intro = part | strip -%}
+    {%- if intro != "" %}
+  <section class="section"><div class="wrap narrow">{{ part }}</div></section>
+    {%- endif -%}
+  {%- else %}
+  <section class="section"><div class="wrap narrow"><h2{{ part }}</div></section>
+  {%- endif -%}
+{%- endfor %}
+</main>
+
+<footer class="footer">
+  <div class="wrap narrow">
+    <p>DELTA/Δ 2027 · a satellite of NetSci 2027, Dresden.</p>
+  </div>
+</footer>
+
+</body>
+</html>

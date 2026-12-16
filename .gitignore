@@ -3,3 +3,6 @@
 __pycache__/
 .claude/
 logo-2027/candidates/
+Gemfile.lock
+_site/
+.bundle/

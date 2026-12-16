@@ -1,0 +1,5 @@
+title: "DELTA/Δ · Discrete Laplacians: Theory and Applications · NetSci 2027 satellite"
+description: "DELTA/Δ, a half-day satellite of NetSci 2027 in Dresden on discrete Laplacians."
+markdown: kramdown
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]
